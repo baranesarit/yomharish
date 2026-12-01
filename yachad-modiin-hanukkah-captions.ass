@@ -7,23 +7,38 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Heebo Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,5,2,50,50,420,-1
-Style: Hook,Heebo Black,68,&H00000000,&H00000000,&H0000E5FF,&H00000000,0,0,0,0,100,100,0,0,3,24,0,8,50,50,110,-1
+Style: Big,Rubik Bubbles,128,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H5A1E3C5A,0,0,0,0,100,100,0,0,1,16,9,5,0,0,0,-1
+Style: Big2,Rubik Bubbles,82,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H5A1E3C5A,0,0,0,0,100,100,0,0,1,13,7,5,0,0,0,-1
+Style: Cap,Secular One,104,&H00401A1A,&H00FFFFFF,&H00FFFFFF,&H5A1E3C5A,0,0,0,0,100,100,0,0,1,15,8,5,0,0,0,-1
+Style: Hand,Playpen Sans Hebrew ExtraBold,66,&H00401A1A,&H00FFFFFF,&H0080DCFF,&H00000000,0,0,0,0,100,100,0,0,3,14,0,5,0,0,0,-1
+Style: Stamp,Rubik Dirt,70,&H002C24C8,&H00FFFFFF,&H00FFFFFF,&H64000000,0,0,0,0,100,100,0,0,1,10,5,5,0,0,0,-1
+Style: Phone,Karantina,150,&H002C24C8,&H00FFFFFF,&H00FFFFFF,&H5A1E3C5A,0,0,0,0,100,100,2,0,1,14,8,5,0,0,0,-1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 5,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}חנוכה בבית ספר‏\Nיחד מודיעין‏
-Dialogue: 5,0:00:03.00,0:00:14.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}המופע ׳מכבי על הזמן׳‏\Nלשכבות א׳–ג׳‏
-Dialogue: 5,0:00:14.00,0:00:29.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}מרחבי הרפתקאות‏\N׳סוד המכבים׳ לשכבות ד׳–ו׳‏
-Dialogue: 5,0:00:29.00,0:00:44.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}מכתב התודה‏\Nשל רכזת בית הספר‏
-Dialogue: 5,0:00:44.00,0:00:48.50,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}רוצים חנוכה כזה‏\Nגם אצלכם?‏
-Dialogue: 1,0:00:00.30,0:00:03.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}שתי הפעלות, {\c&H0000E5FF&}יום אחד{\c&H00FFFFFF&}‏
-Dialogue: 1,0:00:03.20,0:00:07.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מופע {\c&H0000E5FF&}חי{\c&H00FFFFFF&} ואינטראקטיבי‏
-Dialogue: 1,0:00:07.00,0:00:10.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מסע בזמן‏\Nלימי {\c&H0000E5FF&}המכבים{\c&H00FFFFFF&}‏
-Dialogue: 1,0:00:10.50,0:00:14.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}כל האולם {\c&H0000E5FF&}משתתף!{\c&H00FFFFFF&}‏
-Dialogue: 1,0:00:14.20,0:00:16.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}המערה מחכה...‏
-Dialogue: 1,0:00:16.50,0:00:19.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}חידות{\c&H00FFFFFF&} וצפנים‏
-Dialogue: 1,0:00:19.00,0:00:21.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עבודת {\c&H0000E5FF&}צוות{\c&H00FFFFFF&}‏
-Dialogue: 1,0:00:21.50,0:00:24.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מפצחים את {\c&H0000E5FF&}הסוד{\c&H00FFFFFF&}‏
-Dialogue: 1,0:00:24.00,0:00:29.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}פיצחנו!{\c&H00FFFFFF&}‏
-Dialogue: 1,0:00:44.30,0:00:48.50,Cap,,0,0,140,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}אבני דרך{\c&H00FFFFFF&}‏\N050-770-78-96‏
+Dialogue: 2,0:00:00.00,0:00:02.80,Big,,0,0,0,,{\an5\pos(540,300)}{\frz-4\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-2.5)}{\c&H2C24C8&}‏אלבום חנוכה‏
+Dialogue: 2,0:00:00.00,0:00:02.80,Hand,,0,0,0,,{\an5\pos(540,470)}{\frz2\fscx20\fscy20\alpha&HFF&\t(250,251,\alpha&H00&)\t(250,420,\fscx115\fscy115)\t(420,530,\fscx100\fscy100)\t(530,1600,\frz3.5)}‏יחד מודיעין · כסלו תשפ״ז‏
+Dialogue: 2,0:00:00.30,0:00:02.80,Cap,,0,0,0,,{\an5\pos(540,1450)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}‏2 הפעלות. יום אחד.‏
+Dialogue: 2,0:00:00.90,0:00:02.80,Cap,,0,0,0,,{\an5\pos(540,1590)}{\frz3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz4.5)}{\c&H2C24C8&}‏אפס שעמום!‏
+Dialogue: 2,0:00:02.80,0:00:12.80,Hand,,0,0,0,,{\an5\pos(540,250)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}‏שכבות א׳–ג׳ · המופע‏
+Dialogue: 2,0:00:02.80,0:00:12.80,Big,,0,0,0,,{\an5\pos(540,400)}{\frz3\fscx20\fscy20\alpha&HFF&\t(120,121,\alpha&H00&)\t(120,290,\fscx115\fscy115)\t(290,400,\fscx100\fscy100)\t(400,1600,\frz4.5)}{\c&HA0501E&}‏מכבי על הזמן!‏
+Dialogue: 2,0:00:03.10,0:00:06.30,Cap,,0,0,0,,{\an5\pos(540,1400)}{\frz-3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-1.5)}‏מכבי... על הזמן?!‏
+Dialogue: 2,0:00:06.50,0:00:09.30,Cap,,0,0,0,,{\an5\pos(540,1450)}{\frz2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz3.5)}‏שחקן חי‏
+Dialogue: 2,0:00:07.20,0:00:09.30,Cap,,0,0,0,,{\an5\pos(540,1590)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}{\c&HA0501E&}‏וגם מסך ענק!‏
+Dialogue: 2,0:00:09.50,0:00:12.80,Cap,,0,0,0,,{\an5\pos(540,1410)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}‏כל האולם‏
+Dialogue: 2,0:00:10.10,0:00:12.80,Cap,,0,0,0,,{\an5\pos(540,1550)}{\frz3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz4.5)}{\c&H2C24C8&}‏בפנים!‏
+Dialogue: 2,0:00:12.80,0:00:25.00,Hand,,0,0,0,,{\an5\pos(540,250)}{\frz2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz3.5)}‏שכבות ד׳–ו׳ · מרחבי הרפתקאות‏
+Dialogue: 2,0:00:12.80,0:00:25.00,Big,,0,0,0,,{\an5\pos(540,400)}{\frz-3\fscx20\fscy20\alpha&HFF&\t(120,121,\alpha&H00&)\t(120,290,\fscx115\fscy115)\t(290,400,\fscx100\fscy100)\t(400,1600,\frz-1.5)}{\c&H3C8C2A&}‏סוד המכבים‏
+Dialogue: 2,0:00:13.00,0:00:15.40,Cap,,0,0,0,,{\an5\pos(540,1430)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}‏רגע אחד: אולם ספורט...‏
+Dialogue: 2,0:00:15.60,0:00:18.00,Cap,,0,0,0,,{\an5\pos(540,1450)}{\frz2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz3.5)}‏...ורגע אחרי:‏
+Dialogue: 2,0:00:16.20,0:00:18.00,Cap,,0,0,0,,{\an5\pos(540,1590)}{\frz-3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-1.5)}{\c&H2C24C8&}‏מערה!‏
+Dialogue: 2,0:00:18.20,0:00:20.60,Cap,,0,0,0,,{\an5\pos(540,1560)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}‏צפנים בכתב עתיק‏
+Dialogue: 2,0:00:20.80,0:00:22.80,Cap,,0,0,0,,{\an5\pos(540,1650)}{\frz3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz4.5)}‏פיצחו?‏
+Dialogue: 2,0:00:23.00,0:00:25.00,Cap,,0,0,0,,{\an5\pos(540,1650)}{\frz-3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-1.5)}{\c&H2C24C8&}‏פיצחו!!!‏
+Dialogue: 2,0:00:23.25,0:00:25.00,Stamp,,0,0,0,,{\an5\pos(840,720)}{\frz14\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz15.5)}‏מדבקה נדירה!‏
+Dialogue: 2,0:00:25.00,0:00:39.00,Big2,,0,0,0,,{\an5\pos(540,190)}{\frz-2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-0.5)}{\c&H2C24C8&}‏המדבקה הכי שווה באלבום:‏
+Dialogue: 2,0:00:25.30,0:00:39.00,Hand,,0,0,0,,{\an5\pos(540,330)}{\frz2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz3.5)}‏מכתב התודה מהרכזת‏
+Dialogue: 2,0:00:39.00,0:00:43.50,Big,,0,0,0,,{\an5\pos(540,330)}{\frz-3\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz-1.5)}{\c&H2C24C8&}‏חסרה לכם‏\N‏המדבקה הזו?‏
+Dialogue: 2,0:00:39.60,0:00:43.50,Cap,,0,0,0,,{\an5\pos(540,1440)}{\frz2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz3.5)}{\c&HA0501E&}‏אבני דרך‏
+Dialogue: 2,0:00:39.90,0:00:43.50,Phone,,0,0,0,,{\an5\pos(540,1600)}{\frz-1.5\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz0.0)}‏050-770-78-96‏
+Dialogue: 2,0:00:40.40,0:00:43.50,Hand,,0,0,0,,{\an5\pos(540,1740)}{\frz2\fscx20\fscy20\alpha&HFF&\t(0,1,\alpha&H00&)\t(0,170,\fscx115\fscy115)\t(170,280,\fscx100\fscy100)\t(280,1600,\frz3.5)}‏שריינו עכשיו לחנוכה הבא!‏
