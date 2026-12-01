@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Heebo Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,5,2,50,50,420,-1
+Style: Hook,Heebo Black,68,&H00000000,&H00000000,&H0000E5FF,&H00000000,0,0,0,0,100,100,0,0,3,24,0,8,50,50,110,-1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:03.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}חנוכה בבית ספר‏\Nיחד מודיעין‏
+Dialogue: 5,0:00:03.00,0:00:14.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}המופע ׳מכבי על הזמן׳‏\Nלשכבות א׳–ג׳‏
+Dialogue: 5,0:00:14.00,0:00:29.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}מרחבי הרפתקאות‏\N׳סוד המכבים׳ לשכבות ד׳–ו׳‏
+Dialogue: 5,0:00:29.00,0:00:44.00,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}מכתב התודה‏\Nשל רכזת בית הספר‏
+Dialogue: 5,0:00:44.00,0:00:48.50,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}רוצים חנוכה כזה‏\Nגם אצלכם?‏
+Dialogue: 1,0:00:00.30,0:00:03.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}שתי הפעלות, {\c&H0000E5FF&}יום אחד{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:03.20,0:00:07.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מופע {\c&H0000E5FF&}חי{\c&H00FFFFFF&} ואינטראקטיבי‏
+Dialogue: 1,0:00:07.00,0:00:10.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מסע בזמן‏\Nלימי {\c&H0000E5FF&}המכבים{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:10.50,0:00:14.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}כל האולם {\c&H0000E5FF&}משתתף!{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:14.20,0:00:16.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}המערה מחכה...‏
+Dialogue: 1,0:00:16.50,0:00:19.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}חידות{\c&H00FFFFFF&} וצפנים‏
+Dialogue: 1,0:00:19.00,0:00:21.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עבודת {\c&H0000E5FF&}צוות{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:21.50,0:00:24.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מפצחים את {\c&H0000E5FF&}הסוד{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:24.00,0:00:29.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}פיצחנו!{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:44.30,0:00:48.50,Cap,,0,0,140,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}אבני דרך{\c&H00FFFFFF&}‏\N050-770-78-96‏
