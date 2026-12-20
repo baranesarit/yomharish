@@ -27,23 +27,33 @@ work = P(E.get("workdir", "work_" + os.path.splitext(os.path.basename(ep_path))[
 os.makedirs(work, exist_ok=True)
 logo = P(E.get("logo", os.path.join(ASSETS, "logo.png")))
 theme = P(E.get("theme", os.path.join(ASSETS, "theme.mp3")))
-video, out = P(E["video"]), P(E["out"])
+out = P(E["out"])
 
 def run(cmd): subprocess.run(cmd, check=True)
 def dur(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
 
-# ---------- words -> edited timeline -> caption chunks ----------
-words = [w for s in json.load(open(P(E["words"]))) for w in s["words"]]
-segs = E.get("segments") or [[0.0, dur(video)]]
+# ---------- sources: one clip ("video"/"words") or several ("videos"/"words" as dicts) ----------
+if "videos" in E:
+    videos = {k: P(v) for k, v in E["videos"].items()}
+    wsrc = E["words"] if isinstance(E["words"], dict) else {}
+else:
+    videos = {"main": P(E["video"])}
+    wsrc = {"main": E["words"]}
+fit = E.get("fit", {})   # clip -> "cover" (default, fill+crop) | "blur" (whole frame on blurred background)
+words_by = {k: [w for s in json.load(open(P(p))) for w in s["words"]] for k, p in wsrc.items()}
+first = next(iter(videos))
+segs = [s if len(s) == 3 else [first, s[0], s[1]] for s in (E.get("segments") or [[first, 0.0, dur(videos[first])]])]
+mute = set(E.get("no_captions", []))   # clips whose speech gets no captions (e.g. unclear shouting)
+video = videos[first]
 fixes = E.get("fixes", {})
 glue = set(E.get("glue", []))            # words that must stay on one caption with the next word
 hl = set(h.strip(",.?!") for h in E.get("highlights", []))
 maxch, maxw = E.get("max_chars", 13), E.get("max_words", 3)
 
 t, items = 0.0, []
-for a, b in segs:
+for clip, a, b in segs:
     seg = []
-    for w in words:
+    for w in ([] if clip in mute else words_by.get(clip, [])):
         if w["s"] >= a - 0.05 and w["e"] <= b + 0.15:
             txt = w["w"].strip().lstrip("‫‪-")
             txt = fixes.get(txt, txt)
@@ -108,7 +118,7 @@ ass_path = os.path.join(work, "captions.ass")
 open(ass_path, "w").write("\n".join(ass) + "\n")
 with open(os.path.join(work, "captions.txt"), "w") as f:
     for s, e, cur in caps: f.write(f"{s:6.2f}-{e:6.2f}  {' '.join(c[0] for c in cur)}\n")
-print(f"edited footage {T:.1f}s (from {dur(video):.1f}s), {len(caps)} captions -> {work}/captions.txt")
+print(f"edited footage {T:.1f}s (from {sum(dur(v) for v in videos.values()):.1f}s), {len(caps)} captions -> {work}/captions.txt")
 
 # ---------- intro ----------
 intro = os.path.join(work, "intro.mp4")
@@ -120,21 +130,48 @@ run(cmd)
 run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-i", f"{frames}/f%04d.png", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", intro])
 
 # ---------- main footage ----------
+names = list(videos)
+idx = {k: i for i, k in enumerate(names)}
+LOGO_IN = len(names)
+COVER = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+def blurfit(src, dst, n):
+    return (f"{src}split[{n}a][{n}b];[{n}a]{COVER},boxblur=20:2[{n}bg];"
+            f"[{n}b]scale={W}:{H}:force_original_aspect_ratio=decrease[{n}fg];[{n}bg][{n}fg]overlay=(W-w)/2:(H-h)/2{dst}")
 f, c = "", ""
-for i, (a, b) in enumerate(segs):
-    f += (f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];"
-          f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.03):.3f}:d=0.03[a{i}];")
+for i, (clip, a, b) in enumerate(segs):
+    k = idx[clip]
+    f += f"[{k}:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30,setsar=1[r{i}];"
+    if fit.get(clip) == "blur":
+        f += blurfit(f"[r{i}]", f",setsar=1,format=yuv420p[v{i}];", f"s{i}")
+    else:
+        f += f"[r{i}]{COVER},setsar=1,format=yuv420p[v{i}];"
+    f += (f"[{k}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
+          f"afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.03):.3f}:d=0.03[a{i}];")
     c += f"[v{i}][a{i}]"
-f += c + f"concat=n={len(segs)}:v=1:a=1[cv][ca]"
+f += c + f"concat=n={len(segs)}:v=1:a=1[cv0][ca]"
+# B-roll photos over the footage (voice keeps playing, captions stay on top)
+broll = E.get("broll", [])
+inputs = []
+cur = "[cv0]"
+for j, br in enumerate(broll):
+    n = LOGO_IN + 1 + j
+    d, at = br["dur"], br["at"]
+    inputs += ["-loop", "1", "-t", f"{d}", "-i", P(br["image"])]
+    f += (";" + blurfit(f"[{n}:v]fps=30,", f"[bc{j}];", f"b{j}") +
+          f"[bc{j}]scale=w='trunc({W}*(1+0.08*t/{d})/2)*2':h=-2:eval=frame,crop={W}:{H},format=yuva420p,"
+          f"fade=t=in:d=0.2:alpha=1,fade=t=out:st={d - 0.2}:d=0.2:alpha=1,setpts=PTS-STARTPTS+{at}/TB[bp{j}];"
+          f"{cur}[bp{j}]overlay=0:0:eof_action=pass:enable='between(t,{at},{at + d})'[cv{j + 1}]")
+    cur = f"[cv{j + 1}]"
 esc = ass_path.replace(":", "\\:").replace("'", "\\'")
-vf = (f"{f};[1:v]scale=440:-1,format=rgba,fade=t=in:st={T}:d=0.3:alpha=1[lg];"
-      f"[cv]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,setsar=1,"
+vf = (f"{f};[{LOGO_IN}:v]scale=440:-1,format=rgba,fade=t=in:st={T}:d=0.3:alpha=1[lg];"
+      f"{cur}"
       f"tpad=stop_mode=clone:stop_duration={END_CARD},trim=0:{END},"
       f"boxblur=12:2:enable='gte(t,{T})',eq=brightness=-0.15:enable='gte(t,{T})',fade=t=in:st=0:d=0.35:color=white[bg];"
       f"[bg][lg]overlay=(W-w)/2:150:enable='gte(t,{T})',ass='{esc}':fontsdir='{FONTDIR}',format=yuv420p[v];"
       f"[ca]aresample=48000,apad,atrim=0:{END}[a]")
 main = os.path.join(work, "main.mp4")
-run(["ffmpeg", "-v", "error", "-y", "-i", video, "-loop", "1", "-t", f"{END}", "-i", logo, "-filter_complex", vf,
+src_in = [x for k in names for x in ("-i", videos[k])]
+run(["ffmpeg", "-v", "error", "-y", *src_in, "-loop", "1", "-t", f"{END}", "-i", logo, *inputs, "-filter_complex", vf,
      "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", main])
 
 # ---------- join + music ----------

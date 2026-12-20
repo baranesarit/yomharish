@@ -53,6 +53,20 @@ digits, OFL), and `scripts/`. Output is 576×1024, 30fps, H.264/AAC, loudness �
    | `highlights` | words shown in yellow — places, names, numbers, key terms of the episode |
    | `handles` | `{"instagram": "sarita.baranes", "tiktok": "sarita.baranes"}` (default) |
 
+   **Several clips** (the user often sends 2–3 videos from one outing): use
+   `"videos": {"museum": "v3.mp4", "hall": "v1.mp4"}` and `"words": {"museum": "w3.json", ...}`
+   instead of `video`/`words`, and write segments as `["museum", start, end]` — order them
+   to tell the story (e.g. chronological). `"fit": {"clip": "blur"}` shows a landscape clip
+   whole on a blurred background instead of cropping people out. `"no_captions": ["clip"]`
+   for unclear shouting/singing (and tell the user).
+
+   **Photos** (B-roll): `"broll": [{"image": "img/p1.jpg", "at": 12.4, "dur": 2.5}, ...]` —
+   `at` is seconds in the *edited* footage timeline (sum of segment lengths before it, see
+   `captions.txt`). The voice keeps playing and captions stay on top; photos get a slow
+   zoom, and horizontal ones a blurred background. Place each photo on the sentence it
+   illustrates (1–2.5s each), and skip near-duplicates. Photos sent as chat attachments
+   are saved under the session's `images/` folder.
+
 5. **Render**: `python3 scripts/render.py work/episode.json --preview` (~3 min on 4 CPUs).
    Then check `work_*/captions.txt` (every caption with timing) and look at
    `*_preview.png` — frames at 0.0s, 0.5s, footage, and the end card. Grab full-size
