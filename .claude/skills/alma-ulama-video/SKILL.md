@@ -85,4 +85,5 @@ digits, OFL), and `scripts/`. Output is 576×1024, 30fps, H.264/AAC, loudness �
   last line starts and update them.
 - The Suno page cannot be downloaded without the user's login — ask the user to upload the
   MP3 (⋯ → Download → MP3 Audio) instead of trying to fetch it.
+- The final encode (`PHONE_SAFE` in render.py) has no B-frames, a keyframe every second and BT.709 tags, so phones and Instagram/TikTok never show a black first second. Keep it.
 - Footage of other aspect ratios is scaled to cover 576×1024 and center-cropped.

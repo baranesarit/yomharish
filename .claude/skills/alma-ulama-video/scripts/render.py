@@ -30,6 +30,14 @@ theme = P(E.get("theme", os.path.join(ASSETS, "theme.mp3")))
 out = P(E["out"])
 
 def run(cmd): subprocess.run(cmd, check=True)
+
+# Final encode tuned so phones/WhatsApp/Instagram/TikTok show the logo from the very first
+# frame (no black first second): no B-frames (no video edit-list offset), keyframe every 1s,
+# explicit BT.709 tags, broadly supported profile/level, moov atom up front.
+PHONE_SAFE = ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high", "-level", "4.0",
+              "-pix_fmt", "yuv420p", "-bf", "0", "-g", "30", "-keyint_min", "30", "-sc_threshold", "0",
+              "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv",
+              "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart"]
 def dur(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
 
 # ---------- sources: one clip ("video"/"words") or several ("videos"/"words" as dicts) ----------
@@ -182,7 +190,7 @@ af = (f"[0:v][1:v]concat=n=2:v=1:a=0[v];"
       f"[1:a]adelay={int(INTRO * 1000)}|{int(INTRO * 1000)}[voice];"
       f"[m][voice][tail]amix=inputs=3:duration=longest:normalize=0,loudnorm=I=-15:TP=-1.5[a]")
 run(["ffmpeg", "-v", "error", "-y", "-i", intro, "-i", main, "-i", theme, "-filter_complex", af,
-     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out])
+     "-map", "[v]", "-map", "[a]", *PHONE_SAFE, out])
 print(f"done: {out}  ({dur(out):.1f}s)")
 
 if "--preview" in sys.argv:
