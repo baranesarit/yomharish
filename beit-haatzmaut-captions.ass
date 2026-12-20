@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 576
+PlayResY: 1024
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Heebo Black,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,4.5,3,2,30,30,250,-1
+Style: Hook,Heebo Black,40,&H00000000,&H00000000,&H0000E5FF,&H00000000,0,0,0,0,100,100,0,0,3,14,0,8,30,30,70,-1
+Style: Tag,Heebo Black,34,&H00FFFFFF,&H00FFFFFF,&H00573519,&H00000000,0,0,0,0,100,100,0,0,3,12,0,8,30,30,200,-1
+Style: End,Heebo Black,56,&H0000E5FF,&H0000E5FF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,7,4,5,30,30,0,-1
+Style: End2,Heebo Black,40,&H00FFFFFF,&H00FFFFFF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,6,3,5,30,30,0,-1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:41.80,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}איפה הוכרזה\Nמדינת ישראל???‏
+Dialogue: 4,0:00:00.30,0:00:04.60,Tag,,0,0,0,,{\fad(250,300)\fscx60\fscy60\t(0,200,\fscx100\fscy100)}שדרות רוטשילד • תל אביב‏
+Dialogue: 1,0:00:00.00,0:00:02.32,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}...מכריזים בזאת‏
+Dialogue: 1,0:00:02.32,0:00:04.42,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}על {\c&H0000E5FF&}הקמת{\c&H00FFFFFF&} מדינה {\c&H0000E5FF&}יהודית{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:04.42,0:00:06.38,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}בארץ {\c&H0000E5FF&}ישראל,{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:06.38,0:00:08.26,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}היא {\c&H0000E5FF&}מדינת{\c&H00FFFFFF&} {\c&H0000E5FF&}ישראל!{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:08.60,0:00:09.02,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עלמא,‏
+Dialogue: 1,0:00:09.10,0:00:09.92,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}איפה אנחנו?‏
+Dialogue: 1,0:00:09.99,0:00:11.39,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אנחנו {\c&H0000E5FF&}בבית{\c&H00FFFFFF&} {\c&H0000E5FF&}העצמאות.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:11.45,0:00:12.13,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה זה הבית‏
+Dialogue: 1,0:00:12.13,0:00:12.35,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הזה?‏
+Dialogue: 1,0:00:12.35,0:00:12.97,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה היה כאן?‏
+Dialogue: 1,0:00:13.10,0:00:14.02,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}פה היה בעצם‏
+Dialogue: 1,0:00:14.02,0:00:16.02,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}את {\c&H0000E5FF&}הקמת{\c&H00FFFFFF&} {\c&H0000E5FF&}המדינה.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:16.16,0:00:17.24,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}הכרזת{\c&H00FFFFFF&} {\c&H0000E5FF&}המדינה.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:17.30,0:00:17.86,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מתי זה היה?‏
+Dialogue: 1,0:00:17.92,0:00:19.28,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}יום שישי {\c&H0000E5FF&}14{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:19.28,0:00:20.56,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}במאי{\c&H00FFFFFF&} {\c&H0000E5FF&}1948.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:20.72,0:00:22.02,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מתי יום {\c&H0000E5FF&}העצמאות?{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:22.15,0:00:23.03,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}ה׳{\c&H00FFFFFF&} {\c&H0000E5FF&}באייר.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:23.17,0:00:23.67,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}ה׳{\c&H00FFFFFF&} {\c&H0000E5FF&}באייר!{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:23.75,0:00:25.05,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}כל הכבוד.‏
+Dialogue: 1,0:00:25.16,0:00:26.40,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}המבנה עכשיו בשיפוצים,‏
+Dialogue: 1,0:00:26.44,0:00:27.16,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אבל אנחנו פה.‏
+Dialogue: 1,0:00:27.25,0:00:27.51,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עלמא,‏
+Dialogue: 1,0:00:27.51,0:00:27.67,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אגב,‏
+Dialogue: 1,0:00:27.67,0:00:28.01,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מי זה פה‏
+Dialogue: 1,0:00:28.01,0:00:28.47,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}על הסוס?‏
+Dialogue: 1,0:00:28.81,0:00:29.11,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אה,‏
+Dialogue: 1,0:00:29.11,0:00:29.73,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה {\c&H0000E5FF&}דיזנגוף.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:29.85,0:00:30.37,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה הוא היה?‏
+Dialogue: 1,0:00:30.45,0:00:31.61,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ראש העיר {\c&H0000E5FF&}הראשון{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:31.61,0:00:32.85,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}של {\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}אביב.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:32.95,0:00:33.55,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מי גילה לך‏
+Dialogue: 1,0:00:33.55,0:00:33.84,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}את זה?‏
+Dialogue: 1,0:00:33.84,0:00:34.42,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הדודה שלי.‏
+Dialogue: 1,0:00:34.44,0:00:35.26,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הדודה שלי הכי‏
+Dialogue: 1,0:00:35.26,0:00:35.62,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}חכמה.‏
+Dialogue: 6,0:00:41.85,0:00:44.90,End2,,0,0,0,,{\pos(288,620)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}מוזמנים לעקוב אחרינו‏
+Dialogue: 6,0:00:42.10,0:00:44.90,End,,0,0,0,,{\pos(288,700)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}באינסטגרם‏
+Dialogue: 6,0:00:42.25,0:00:44.90,End2,,0,0,0,,{\pos(288,765)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎
+Dialogue: 6,0:00:42.45,0:00:44.90,End,,0,0,0,,{\pos(288,845)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}ובטיקטוק‏
+Dialogue: 6,0:00:42.60,0:00:44.90,End2,,0,0,0,,{\pos(288,910)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎
