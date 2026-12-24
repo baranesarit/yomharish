@@ -138,25 +138,30 @@ run(cmd)
 run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-i", f"{frames}/f%04d.png", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", intro])
 
 # ---------- main footage ----------
-names = list(videos)
-idx = {k: i for i, k in enumerate(names)}
-LOGO_IN = len(names)
 COVER = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
 def blurfit(src, dst, n):
     return (f"{src}split[{n}a][{n}b];[{n}a]{COVER},boxblur=20:2[{n}bg];"
             f"[{n}b]scale={W}:{H}:force_original_aspect_ratio=decrease[{n}fg];[{n}bg][{n}fg]overlay=(W-w)/2:(H-h)/2{dst}")
-f, c = "", ""
-for i, (clip, a, b) in enumerate(segs):
-    k = idx[clip]
-    f += f"[{k}:v]trim={a}:{b},setpts=PTS-STARTPTS,fps=30,setsar=1[r{i}];"
-    if fit.get(clip) == "blur":
-        f += blurfit(f"[r{i}]", f",setsar=1,format=yuv420p[v{i}];", f"s{i}")
-    else:
-        f += f"[r{i}]{COVER},setsar=1,format=yuv420p[v{i}];"
-    f += (f"[{k}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
-          f"afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.03):.3f}:d=0.03[a{i}];")
-    c += f"[v{i}][a{i}]"
-f += c + f"concat=n={len(segs)}:v=1:a=1[cv0][ca]"
+# Cut every segment to its own small normalized file first (seek per segment), then join them.
+# One filter graph with many trims of a long clip buffers the whole clip and runs out of memory.
+segdir = os.path.join(work, "segs"); os.makedirs(segdir, exist_ok=True)
+seglist = os.path.join(segdir, "list.txt")
+with open(seglist, "w") as lf:
+    for i, (clip, a, b) in enumerate(segs):
+        d = b - a
+        if fit.get(clip) == "blur":
+            g = blurfit("[0:v]fps=30,setsar=1,", ",setsar=1,format=yuv420p[v]", "s")
+        else:
+            g = f"[0:v]fps=30,setsar=1,{COVER},setsar=1,format=yuv420p[v]"
+        g += (f";[0:a]aresample=48000,aformat=channel_layouts=stereo,"
+              f"afade=t=in:d=0.02,afade=t=out:st={max(0, d - 0.03):.3f}:d=0.03,apad,atrim=0:{d:.3f}[a]")
+        sf = os.path.join(segdir, f"s{i:03d}.mp4")
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a}", "-t", f"{d:.3f}", "-i", videos[clip], "-filter_complex", g,
+             "-map", "[v]", "-map", "[a]", "-t", f"{d:.3f}", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast",
+             "-bf", "0", "-c:a", "pcm_s16le", sf.replace(".mp4", ".mov")])
+        lf.write(f"file '{sf.replace('.mp4', '.mov')}'\n")
+LOGO_IN = 1
+f = "[0:v]setpts=PTS-STARTPTS[cv0];[0:a]asetpts=PTS-STARTPTS[ca]"
 # B-roll photos over the footage (voice keeps playing, captions stay on top)
 broll = E.get("broll", [])
 inputs = []
@@ -178,7 +183,7 @@ vf = (f"{f};[{LOGO_IN}:v]scale=440:-1,format=rgba,fade=t=in:st={T}:d=0.3:alpha=1
       f"[bg][lg]overlay=(W-w)/2:150:enable='gte(t,{T})',ass='{esc}':fontsdir='{FONTDIR}',format=yuv420p[v];"
       f"[ca]aresample=48000,apad,atrim=0:{END}[a]")
 main = os.path.join(work, "main.mp4")
-src_in = [x for k in names for x in ("-i", videos[k])]
+src_in = ["-f", "concat", "-safe", "0", "-i", seglist]
 run(["ffmpeg", "-v", "error", "-y", *src_in, "-loop", "1", "-t", f"{END}", "-i", logo, *inputs, "-filter_complex", vf,
      "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k", main])
 
