@@ -46,6 +46,7 @@ digits, OFL), and `scripts/`. Output is 576×1024, 30fps, H.264/AAC, loudness �
    | `title` | episode name, big yellow (auto-fits width) — e.g. "קומראן", "קאסר אל יהוד" |
    | `subtitle` | short white pill under the title — e.g. "מעברות הירדן" |
    | `hook` | yellow box on top for the first `hook_dur` seconds (default 4) and then fades out — never for the whole video. A short, punchy teaser with a surprising fact or number ("20 איש בחדר אחד?!"); `\\N` = line break |
+   | `thanks` | optional thank-you box (e.g. to a guide) shown over the last `thanks_dur` seconds of footage (default 4.5), before the end card; `\\N` = line break, `{\\c&H0000E5FF&}…{\\c&HFFFFFF&}` for a yellow word |
    | `tag` | location pill shown 0.3–4.6s, "מקום • אזור" |
    | `segments` | `[[start,end],...]` source seconds to keep, **in play order** (may reorder). Omit = whole clip. Start ~0.1s before the first word, end ~0.1s after the last; never cut inside a word. |
    | `fixes` | `{"heard": "correct"}` per Whisper token (punctuation included, e.g. `"רגל.": "רגיל."`); `""` drops a token; `"מ": "מ־"` joins a prefix to the next word |

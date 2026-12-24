@@ -11,6 +11,7 @@ Style: Cap,Heebo Black,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,10
 Style: Hook,Heebo Black,40,&H00000000,&H00000000,&H0000E5FF,&H00000000,0,0,0,0,100,100,0,0,3,14,0,8,30,30,70,-1
 Style: Tag,Heebo Black,34,&H00FFFFFF,&H00FFFFFF,&H00573519,&H00000000,0,0,0,0,100,100,0,0,3,12,0,8,30,30,200,-1
 Style: End,Heebo Black,56,&H0000E5FF,&H0000E5FF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,7,4,5,30,30,0,-1
+Style: Thanks,Heebo Black,42,&H00FFFFFF,&H00FFFFFF,&H00573519,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,30,30,0,-1
 Style: End2,Heebo Black,40,&H00FFFFFF,&H00FFFFFF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,6,3,5,30,30,0,-1
 
 [Events]
@@ -149,8 +150,9 @@ Dialogue: 1,0:01:50.70,0:01:51.66,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fs
 Dialogue: 1,0:01:51.66,0:01:52.06,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}ארצנו.{\c&H00FFFFFF&}‏
 Dialogue: 1,0:01:52.14,0:01:52.74,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}נכון מאוד.‏
 Dialogue: 1,0:01:52.84,0:01:54.26,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אז בואו {\c&H0000E5FF&}לחצר{\c&H00FFFFFF&} {\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}חי.{\c&H00FFFFFF&}‏
-Dialogue: 6,0:01:54.47,0:01:57.52,End2,,0,0,0,,{\pos(288,620)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}מוזמנים לעקוב אחרינו‏
-Dialogue: 6,0:01:54.72,0:01:57.52,End,,0,0,0,,{\pos(288,700)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}באינסטגרם‏
-Dialogue: 6,0:01:54.87,0:01:57.52,End2,,0,0,0,,{\pos(288,765)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎
-Dialogue: 6,0:01:55.07,0:01:57.52,End,,0,0,0,,{\pos(288,845)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}ובטיקטוק‏
-Dialogue: 6,0:01:55.22,0:01:57.52,End2,,0,0,0,,{\pos(288,910)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎
+Dialogue: 7,0:01:54.02,0:01:58.22,Thanks,,0,0,0,,{\pos(288,360)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)\fad(200,250)}תודה ל{\c&H0000E5FF&}אורה{\c&HFFFFFF&}‏\Nהמדריכה הנפלאה שלנו,‏\Nשבזכות ההדרכה שלה‏\N{\c&H0000E5FF&}עלמא זכרה הכול!!{\c&HFFFFFF&}‏
+Dialogue: 6,0:01:58.27,0:02:01.32,End2,,0,0,0,,{\pos(288,620)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}מוזמנים לעקוב אחרינו‏
+Dialogue: 6,0:01:58.52,0:02:01.32,End,,0,0,0,,{\pos(288,700)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}באינסטגרם‏
+Dialogue: 6,0:01:58.67,0:02:01.32,End2,,0,0,0,,{\pos(288,765)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎
+Dialogue: 6,0:01:58.87,0:02:01.32,End,,0,0,0,,{\pos(288,845)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}ובטיקטוק‏
+Dialogue: 6,0:01:59.02,0:02:01.32,End2,,0,0,0,,{\pos(288,910)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎

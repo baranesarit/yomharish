@@ -108,6 +108,7 @@ ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}"
        "Style: Hook,Heebo Black,40,&H00000000,&H00000000,&H0000E5FF,&H00000000,0,0,0,0,100,100,0,0,3,14,0,8,30,30,70,-1",
        "Style: Tag,Heebo Black,34,&H00FFFFFF,&H00FFFFFF,&H00573519,&H00000000,0,0,0,0,100,100,0,0,3,12,0,8,30,30,200,-1",
        "Style: End,Heebo Black,56,&H0000E5FF,&H0000E5FF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,7,4,5,30,30,0,-1",
+       "Style: Thanks,Heebo Black,42,&H00FFFFFF,&H00FFFFFF,&H00573519,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,30,30,0,-1",
        "Style: End2,Heebo Black,40,&H00FFFFFF,&H00FFFFFF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,6,3,5,30,30,0,-1", "",
        "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 if E.get("hook"):
@@ -117,6 +118,10 @@ if E.get("tag"):
     ass.append(f"Dialogue: 4,{ts(0.3)},{ts(4.6)},Tag,,0,0,0,,{{\\fad(250,300)\\fscx60\\fscy60\\t(0,200,\\fscx100\\fscy100)}}{E['tag']}{RLM}")
 for s, e, cur in caps:
     ass.append(f"Dialogue: 1,{ts(s)},{ts(e)},Cap,,0,0,0,,{POP}{' '.join(colour(c[0]) for c in cur)}{RLM}")
+if E.get("thanks"):  # thank-you box over the last seconds of footage (before the end card)
+    td = min(float(E.get("thanks_dur", 4.5)), T)
+    txt = E["thanks"].replace("\\N", RLM + "\\N")
+    ass.append(f"Dialogue: 7,{ts(T - td)},{ts(T)},Thanks,,0,0,0,,{{\\pos(288,360){POPE}\\fad(200,250)}}{txt}{RLM}")
 hd = E.get("handles", {"instagram": "sarita.baranes", "tiktok": "sarita.baranes"})
 card = [(0, "End2", 620, "מוזמנים לעקוב אחרינו" + RLM),
         (0.25, "End", 700, "באינסטגרם" + RLM), (0.4, "End2", 765, LRM + "@" + hd["instagram"] + LRM),
