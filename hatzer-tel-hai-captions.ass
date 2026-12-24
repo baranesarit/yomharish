@@ -1,0 +1,127 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 576
+PlayResY: 1024
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Heebo Black,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,4.5,3,2,30,30,250,-1
+Style: Hook,Heebo Black,40,&H00000000,&H00000000,&H0000E5FF,&H00000000,0,0,0,0,100,100,0,0,3,14,0,8,30,30,70,-1
+Style: Tag,Heebo Black,34,&H00FFFFFF,&H00FFFFFF,&H00573519,&H00000000,0,0,0,0,100,100,0,0,3,12,0,8,30,30,200,-1
+Style: End,Heebo Black,56,&H0000E5FF,&H0000E5FF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,7,4,5,30,30,0,-1
+Style: End2,Heebo Black,40,&H00FFFFFF,&H00FFFFFF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,6,3,5,30,30,0,-1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:01:32.87,Hook,,0,0,0,,{\fscx40\fscy40\t(0,180,\fscx110\fscy110)\t(180,300,\fscx100\fscy100)}איך נכנסו 20 איש\Nלחדר אחד???‏
+Dialogue: 4,0:00:00.30,0:00:04.60,Tag,,0,0,0,,{\fad(250,300)\fscx60\fscy60\t(0,200,\fscx100\fscy100)}חצר תל חי • הגליל העליון‏
+Dialogue: 1,0:00:00.07,0:00:00.53,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}היי.‏
+Dialogue: 1,0:00:01.09,0:00:01.69,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה קורה?‏
+Dialogue: 1,0:00:01.83,0:00:03.17,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}איפה אנחנו היום?‏
+Dialogue: 1,0:00:03.31,0:00:04.95,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אנחנו פה {\c&H0000E5FF&}בחצר{\c&H00FFFFFF&} {\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}חי.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:05.19,0:00:06.45,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}חצר {\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}חי.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:06.59,0:00:07.65,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה זה החצר‏
+Dialogue: 1,0:00:07.65,0:00:08.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הזאת?‏
+Dialogue: 1,0:00:08.06,0:00:11.64,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}החצר של {\c&H0000E5FF&}קיבוץ{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:11.64,0:00:12.12,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}חי.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:12.22,0:00:12.78,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}וואו,‏
+Dialogue: 1,0:00:12.84,0:00:13.08,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עלמא,‏
+Dialogue: 1,0:00:13.08,0:00:13.30,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}תגידי,‏
+Dialogue: 1,0:00:13.30,0:00:14.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הכול פה {\c&H0000E5FF&}אמיתי?{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:14.11,0:00:15.23,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}אמיתי{\c&H00FFFFFF&} ביותר.‏
+Dialogue: 1,0:00:15.32,0:00:16.32,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מישהו יודע מה‏
+Dialogue: 1,0:00:16.32,0:00:16.63,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה?‏
+Dialogue: 1,0:00:16.63,0:00:18.99,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה {\c&H0000E5FF&}מגל!{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:19.10,0:00:20.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ואת יודעת,‏
+Dialogue: 1,0:00:20.10,0:00:20.58,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אולי גם מה‏
+Dialogue: 1,0:00:20.58,0:00:20.93,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה?‏
+Dialogue: 1,0:00:21.04,0:00:21.84,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}בחיים לא ראיתי‏
+Dialogue: 1,0:00:21.84,0:00:22.44,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}דבר כזה.‏
+Dialogue: 1,0:00:22.58,0:00:23.28,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה מה שהם‏
+Dialogue: 1,0:00:23.28,0:00:24.96,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}היו שמים על‏
+Dialogue: 1,0:00:24.96,0:00:25.94,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}שלוש {\c&H0000E5FF&}אצבעות.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:26.06,0:00:26.98,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}למה זה שימש‏
+Dialogue: 1,0:00:26.98,0:00:27.42,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אותם אז?‏
+Dialogue: 1,0:00:27.57,0:00:29.15,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הם היו אוספים‏
+Dialogue: 1,0:00:29.15,0:00:30.11,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}את {\c&H0000E5FF&}החיטה,{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:30.27,0:00:31.21,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ואז היו קוצרים‏
+Dialogue: 1,0:00:31.21,0:00:31.56,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אותם.‏
+Dialogue: 1,0:00:31.68,0:00:32.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ואז ככה הם‏
+Dialogue: 1,0:00:32.50,0:00:33.26,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}לא היו נהרסים,‏
+Dialogue: 1,0:00:33.34,0:00:34.24,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}כאילו נחתכים.‏
+Dialogue: 1,0:00:34.37,0:00:34.79,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה זה?‏
+Dialogue: 1,0:00:35.25,0:00:36.25,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה {\c&H0000E5FF&}מורג.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:36.55,0:00:37.07,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}מורג.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:37.24,0:00:38.90,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}המורג{\c&H00FFFFFF&} היה כותש‏
+Dialogue: 1,0:00:38.90,0:00:39.74,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}את {\c&H0000E5FF&}החיטה{\c&H00FFFFFF&} כדי‏
+Dialogue: 1,0:00:39.74,0:00:41.04,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}להוציא ממנה {\c&H0000E5FF&}גרגירים.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:41.12,0:00:41.88,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אז זאת אומרת,‏
+Dialogue: 1,0:00:42.02,0:00:42.37,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה זה?‏
+Dialogue: 1,0:00:42.70,0:00:43.42,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}לא יודעת,‏
+Dialogue: 1,0:00:43.46,0:00:44.02,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אין לי מושג‏
+Dialogue: 1,0:00:44.02,0:00:44.37,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה זה.‏
+Dialogue: 1,0:00:44.44,0:00:45.00,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}מחרשה!{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:45.10,0:00:45.86,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}היו שמים את‏
+Dialogue: 1,0:00:45.86,0:00:46.52,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}זה על {\c&H0000E5FF&}החמור.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:46.57,0:00:47.23,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ואז היו שמים‏
+Dialogue: 1,0:00:47.23,0:00:47.85,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}זרעים,{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:47.97,0:00:49.41,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ואחרי שהיה גשם,‏
+Dialogue: 1,0:00:50.01,0:00:51.21,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אז זה היה‏
+Dialogue: 1,0:00:51.21,0:00:51.67,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}גדל.‏
+Dialogue: 1,0:00:51.85,0:00:52.77,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}והיה צומח עוד‏
+Dialogue: 1,0:00:52.77,0:00:53.12,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}חיטה.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:00:53.15,0:00:53.50,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מדהים.‏
+Dialogue: 1,0:00:53.57,0:00:54.27,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}לחדר שינה,‏
+Dialogue: 1,0:00:54.37,0:00:55.49,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ובואי תראי איך‏
+Dialogue: 1,0:00:55.49,0:00:56.97,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}נכנסו {\c&H0000E5FF&}עשרים{\c&H00FFFFFF&} איש.‏
+Dialogue: 1,0:00:57.05,0:00:57.93,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}עשרים{\c&H00FFFFFF&} איש בחדר‏
+Dialogue: 1,0:00:57.93,0:00:58.57,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הקטן שכזה?‏
+Dialogue: 1,0:00:58.59,0:00:59.15,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}עשרים{\c&H00FFFFFF&} איש.‏
+Dialogue: 1,0:00:59.24,0:00:59.56,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}תגידי,‏
+Dialogue: 1,0:00:59.56,0:01:00.46,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}למה יש {\c&H0000E5FF&}שקי{\c&H00FFFFFF&} {\c&H0000E5FF&}חול{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:00.46,0:01:01.18,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}על החלונות?‏
+Dialogue: 1,0:01:01.66,0:01:03.10,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}כי התחילו {\c&H0000E5FF&}לירות{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:03.10,0:01:03.45,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עליהם,‏
+Dialogue: 1,0:01:03.52,0:01:04.30,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הם שמו שק‏
+Dialogue: 1,0:01:04.30,0:01:04.65,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}חול.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:04.84,0:01:05.22,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אה,‏
+Dialogue: 1,0:01:05.52,0:01:06.16,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הבנתי.‏
+Dialogue: 1,0:01:06.23,0:01:07.01,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה עושים פה?‏
+Dialogue: 1,0:01:07.85,0:01:09.11,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הם מנקים את‏
+Dialogue: 1,0:01:09.11,0:01:10.37,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}האקדחים{\c&H00FFFFFF&} שלהם.‏
+Dialogue: 1,0:01:10.43,0:01:10.78,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}רגע,‏
+Dialogue: 1,0:01:10.89,0:01:11.47,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הם שמרו על‏
+Dialogue: 1,0:01:11.47,0:01:12.11,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}עצמם כאילו?‏
+Dialogue: 1,0:01:12.73,0:01:13.77,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}שמרו על עצמם.‏
+Dialogue: 1,0:01:13.87,0:01:14.75,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מי בא לעזור‏
+Dialogue: 1,0:01:14.75,0:01:14.95,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}להם?‏
+Dialogue: 1,0:01:14.95,0:01:15.57,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ללמד אותם {\c&H0000E5FF&}לירות{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:15.57,0:01:15.92,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}בנשק?‏
+Dialogue: 1,0:01:16.07,0:01:16.42,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}טרומפלדור.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:16.53,0:01:17.83,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}יפה מאוד.‏
+Dialogue: 1,0:01:17.89,0:01:18.35,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}מה הם עשו‏
+Dialogue: 1,0:01:18.35,0:01:18.83,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}לחצר,{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:18.91,0:01:19.45,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}הפורעים?‏
+Dialogue: 1,0:01:19.51,0:01:20.15,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}שרפו{\c&H00FFFFFF&} הכול.‏
+Dialogue: 1,0:01:20.24,0:01:22.08,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}כמה נהרגו פה‏
+Dialogue: 1,0:01:22.08,0:01:22.43,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אז,‏
+Dialogue: 1,0:01:22.43,0:01:23.13,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}בחצר{\c&H00FFFFFF&} {\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}חי?{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:23.24,0:01:23.76,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}שמונה.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:23.92,0:01:24.66,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}שמונה{\c&H00FFFFFF&} אנשים,‏
+Dialogue: 1,0:01:24.74,0:01:25.02,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}נכון.‏
+Dialogue: 1,0:01:25.02,0:01:25.76,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}שאחד מהם היה?‏
+Dialogue: 1,0:01:25.84,0:01:27.12,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}יוסף{\c&H00FFFFFF&} {\c&H0000E5FF&}טרומפלדור.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:27.20,0:01:27.94,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}ומה אומרים שהיו‏
+Dialogue: 1,0:01:27.94,0:01:28.68,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}המילים האחרונות‏
+Dialogue: 1,0:01:28.68,0:01:29.06,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}שלו פה?‏
+Dialogue: 1,0:01:29.15,0:01:30.11,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}טוב {\c&H0000E5FF&}למות{\c&H00FFFFFF&} בעד‏
+Dialogue: 1,0:01:30.11,0:01:30.51,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}{\c&H0000E5FF&}ארצנו.{\c&H00FFFFFF&}‏
+Dialogue: 1,0:01:30.59,0:01:31.19,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}נכון מאוד.‏
+Dialogue: 1,0:01:31.29,0:01:32.71,Cap,,0,0,0,,{\fscx55\fscy55\t(0,90,\fscx112\fscy112)\t(90,160,\fscx100\fscy100)}אז בואו {\c&H0000E5FF&}לחצר{\c&H00FFFFFF&} {\c&H0000E5FF&}תל{\c&H00FFFFFF&} {\c&H0000E5FF&}חי.{\c&H00FFFFFF&}‏
+Dialogue: 6,0:01:32.92,0:01:35.97,End2,,0,0,0,,{\pos(288,620)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}מוזמנים לעקוב אחרינו‏
+Dialogue: 6,0:01:33.17,0:01:35.97,End,,0,0,0,,{\pos(288,700)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}באינסטגרם‏
+Dialogue: 6,0:01:33.32,0:01:35.97,End2,,0,0,0,,{\pos(288,765)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎
+Dialogue: 6,0:01:33.52,0:01:35.97,End,,0,0,0,,{\pos(288,845)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}ובטיקטוק‏
+Dialogue: 6,0:01:33.67,0:01:35.97,End2,,0,0,0,,{\pos(288,910)\fad(200,0)\fscx40\fscy40\t(0,220,\fscx108\fscy108)\t(220,340,\fscx100\fscy100)}‎@sarita.baranes‎

@@ -68,7 +68,7 @@ for clip, a, b in segs:
             if txt: seg.append([txt, w["s"] - a + t, min(w["e"], b) - a + t])
     m = []
     for x in seg:
-        if m and (m[-1][0].endswith("־") or m[-1][0] in glue):
+        if m and (m[-1][0].endswith("־") or m[-1][0].split(" ")[-1] in glue):
             sep = "" if m[-1][0].endswith("־") else " "
             m[-1] = [m[-1][0] + sep + x[0], m[-1][1], x[2]]
         else:
