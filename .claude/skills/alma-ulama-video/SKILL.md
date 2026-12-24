@@ -45,7 +45,7 @@ digits, OFL), and `scripts/`. Output is 576×1024, 30fps, H.264/AAC, loudness �
    | `video`, `words`, `out` | paths (relative to the JSON) |
    | `title` | episode name, big yellow (auto-fits width) — e.g. "קומראן", "קאסר אל יהוד" |
    | `subtitle` | short white pill under the title — e.g. "מעברות הירדן" |
-   | `hook` | yellow box on top for the whole video, a teasing question ending in "???"; `\\N` = line break |
+   | `hook` | yellow box on top for the first `hook_dur` seconds (default 4) and then fades out — never for the whole video. A short, punchy teaser with a surprising fact or number ("20 איש בחדר אחד?!"); `\\N` = line break |
    | `tag` | location pill shown 0.3–4.6s, "מקום • אזור" |
    | `segments` | `[[start,end],...]` source seconds to keep, **in play order** (may reorder). Omit = whole clip. Start ~0.1s before the first word, end ~0.1s after the last; never cut inside a word. |
    | `fixes` | `{"heard": "correct"}` per Whisper token (punctuation included, e.g. `"רגל.": "רגיל."`); `""` drops a token; `"מ": "מ־"` joins a prefix to the next word |

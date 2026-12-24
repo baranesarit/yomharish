@@ -111,7 +111,8 @@ ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}"
        "Style: End2,Heebo Black,40,&H00FFFFFF,&H00FFFFFF,&H00573519,&H96000000,0,0,0,0,100,100,0,0,1,6,3,5,30,30,0,-1", "",
        "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 if E.get("hook"):
-    ass.append(f"Dialogue: 5,{ts(0)},{ts(T)},Hook,,0,0,0,,{{\\fscx40\\fscy40\\t(0,180,\\fscx110\\fscy110)\\t(180,300,\\fscx100\\fscy100)}}{E['hook']}{RLM}")
+    hd = min(float(E.get("hook_dur", 4.0)), T)  # hook only at the start, then fades away
+    ass.append(f"Dialogue: 5,{ts(0)},{ts(hd)},Hook,,0,0,0,,{{\\fad(0,400)\\fscx40\\fscy40\\t(0,180,\\fscx110\\fscy110)\\t(180,300,\\fscx100\\fscy100)}}{E['hook']}{RLM}")
 if E.get("tag"):
     ass.append(f"Dialogue: 4,{ts(0.3)},{ts(4.6)},Tag,,0,0,0,,{{\\fad(250,300)\\fscx60\\fscy60\\t(0,200,\\fscx100\\fscy100)}}{E['tag']}{RLM}")
 for s, e, cur in caps:
